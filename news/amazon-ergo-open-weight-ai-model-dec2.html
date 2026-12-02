@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>아마존, 오픈웨이트 AI 모델 '에르고' 공개…추론 전용 칩 '트레이니엄3SR'도 선보여 - 올딜 NEW'S</title>
+<style>
+  :root{color-scheme:light dark;}
+  body{margin:0;background:#f4f5f7;color:#1c1f24;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;line-height:1.75;}
+  @media (prefers-color-scheme:dark){body{background:#15171b;color:#e6e8eb;}}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:#fff;border-bottom:1px solid #e3e5e8;position:sticky;top:0;}
+  @media (prefers-color-scheme:dark){nav{background:#1c1f24;border-bottom:1px solid #2a2e35;}}
+  .logo{font-weight:700;font-size:1.15rem;}
+  nav a{color:#2563eb;text-decoration:none;font-size:0.95rem;}
+  main{max-width:720px;margin:0 auto;padding:28px 20px 60px;}
+  .badge{display:inline-block;background:#eaf1ff;color:#2563eb;font-size:0.82rem;font-weight:600;padding:4px 12px;border-radius:999px;margin-bottom:14px;}
+  @media (prefers-color-scheme:dark){.badge{background:#1d2c4d;color:#8ab4ff;}}
+  h1{font-size:1.55rem;line-height:1.4;margin:0 0 10px;}
+  .date{color:#8a8f98;font-size:0.88rem;margin-bottom:24px;}
+  article p{margin:0 0 18px;font-size:1.02rem;}
+  figure.photo{margin:24px 0;}
+  figure.photo img{width:100%;max-height:360px;object-fit:cover;border-radius:10px;display:block;}
+  figure.photo figcaption{text-align:right;font-size:0.78rem;color:#9aa0a8;margin-top:6px;}
+  figure.photo figcaption a{color:#9aa0a8;}
+</style>
+</head>
+<body>
+<nav>
+  <span class="logo">📰 올딜 NEW'S</span>
+  <a href="index.html">← 목록으로</a>
+</nav>
+<main>
+  <span class="badge">💻 IT/과학</span>
+  <h1>아마존, 오픈웨이트 AI 모델 '에르고' 공개…추론 전용 칩 '트레이니엄3SR'도 선보여</h1>
+  <div class="date">2026년 12월 2일</div>
+  <article>
+    <p>아마존이 누구나 내려받아 쓸 수 있는 오픈웨이트 인공지능 모델을 내놨다. 아마존웹서비스(AWS)는 1일(현지시간) 미국에서 열린 연례 행사 '리인벤트 2026'에서 대규모 언어모델 '에르고'를 공개했다. 모델의 가중치를 외부에 공개해 기업이나 개발자가 직접 실행하고 고칠 수 있도록 한 것이 특징이다. 함께 추론 전용 반도체 시스템 '트레이니엄3SR'도 발표하며 모델과 칩을 아우르는 전략을 드러냈다.</p>
+    <p>에르고는 전체 매개변수가 1조1000억 개에 이르지만, 토큰 하나를 처리할 때는 이 가운데 550억 개만 활용하는 전문가 혼합(MoE) 구조로 설계됐다. 필요한 부분만 골라 계산하는 방식이어서 덩치에 비해 연산 비용을 줄일 수 있다. 아마존은 이 모델을 코딩과 기업용 에이전트 업무에 특화된 추론 모델로 소개했다. 반복적인 업무를 스스로 처리하는 AI 에이전트 수요가 커지는 흐름을 겨냥한 것으로 보인다.</p>
+    <figure class="photo">
+      <img src="images/amazon-ergo-open-weight-ai-model-dec2-1.webp" alt="데이터센터에 늘어선 서버 랙">
+      <figcaption>Photo by Cory M. Grenier · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption>
+    </figure>
+    <p>라이선스 조건도 비교적 개방적이다. 가중치는 '아마존 에르고 오픈웨이트 라이선스'에 따라 무료로 제공되며, 이용 정책을 지키면 모델을 실행하거나 미세 조정하고 수정해 재배포하는 것까지 허용된다. 상업적 이용도 가능하다. 기업들은 발표 당일부터 오픈소스 AI 플랫폼인 허깅페이스에서 가중치를 내려받을 수 있다. AWS의 생성형 AI 서비스 베드록에서 쓸 경우 이용료는 입력 100만 토큰당 1달러, 출력 100만 토큰당 3달러로 책정됐다.</p>
+    <p>성능에 대해서는 아마존 자체 평가에서 비교 대상인 다른 오픈웨이트 모델들을 앞섰다고 밝혔다. 다만 이는 회사가 직접 실시한 측정 결과여서, 외부 연구자와 개발자들의 독립적인 검증을 거쳐야 실제 경쟁력을 판단할 수 있다. 속도 측면에서는 트레이니엄3 환경에서 초당 400개 이상의 토큰을 생성한다고 소개했다. 고속 버전인 '에르고 터보'는 초당 2200개 토큰을 만들어낸다고 밝혔으며, 우선 제한된 프리뷰 형태로 제공된다.</p>
+    <p>에르고 터보의 속도를 뒷받침하는 것이 새 추론 칩 시스템 트레이니엄3SR이다. AI가 답을 내놓는 과정은 입력 내용을 분석하는 단계와 답변 토큰을 하나씩 생성하는 단계로 나뉜다. 기존에는 칩 하나가 두 단계를 모두 처리했지만, 트레이니엄3SR은 연산량이 많은 입력 분석은 트레이니엄3에 맡기고 빠른 메모리 접근이 중요한 답변 생성은 SRAM 기반 칩에 배분했다. 단계별로 적합한 칩에 일을 나눠 효율을 끌어올리겠다는 구상이다.</p>
+    <figure class="photo">
+      <img src="images/amazon-ergo-open-weight-ai-model-dec2-2.webp" alt="서버실 내부 장비">
+      <figcaption>Photo by Cory M. Grenier · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption>
+    </figure>
+    <p>업계에서는 이번 발표를 오픈웨이트 시장의 판도 변화와 연결해 해석한다. 그동안 가중치를 공개한 고성능 모델 시장은 중국 기업들의 모델이 빠르게 존재감을 키워 왔다. 미국 기업들도 잇따라 오픈웨이트 모델을 내놓는 가운데, 아마존이 본격적으로 뛰어들면서 미국산 대안을 원하는 기업 고객을 겨냥한 경쟁이 한층 치열해질 전망이다. 클라우드 서비스와 자체 칩을 함께 보유한 아마존의 강점이 어떻게 작용할지도 관심사다.</p>
+    <p>남은 관건은 실제 현장에서의 평가다. 오픈웨이트 모델은 기업이 자체 서버에서 직접 운영하며 데이터를 통제할 수 있다는 장점이 있지만, 그만큼 안전한 활용을 위한 관리 책임도 사용자에게 넘어간다. 개발자 생태계가 에르고를 얼마나 빠르게 받아들일지, 그리고 아마존이 밝힌 성능과 속도가 외부 검증에서도 확인될지에 따라 이번 승부수의 성패가 갈릴 것으로 보인다.</p>
+  </article>
+</main>
+</body>
+</html>
